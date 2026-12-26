@@ -47,4 +47,4 @@ Classification models (Logistic Regression and Decision Trees) that predict stud
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/shazil-ahmad-shiraz-dev/) · [Email](mailto:shazilahmadshiraz@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shazil-ahmad-shiraz-dev/) 
