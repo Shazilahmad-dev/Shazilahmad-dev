@@ -1,6 +1,6 @@
 # Hi, I’m Shazil Ahmad Shiraz 👋
 
-**DevOps & Cloud | CI/CD | DevSecOps**
+**DevOps Engineer | Cloud Infrastructure | CI/CD | DevSecOps**
 Computer Science graduate, The University of Lahore · Lahore, Pakistan
 
 I have more than 8 months of DevOps internship experience across CI/CD pipelines, cloud infrastructure and containerized services. I’m looking for DevOps, Cloud, Build & Release and junior DevSecOps opportunities, including remote roles.
