@@ -1,46 +1,49 @@
-# Hey I'm Shazil Ahmad
+# Hi, I’m Shazil Ahmad Shiraz 👋
 
--> Computer Science Graduate   
--> Currently learning Cloud Computing (AWS)
+**DevOps & Cloud | CI/CD | DevSecOps**
+Computer Science graduate, The University of Lahore · Lahore, Pakistan
 
----
+I have more than 8 months of DevOps internship experience across CI/CD pipelines, cloud infrastructure and containerized services. I’m looking for DevOps, Cloud, Build & Release and junior DevSecOps opportunities, including remote roles.
 
-##  About Me
-I am a Computer Science graduate with hands-on experience in building real-world projects using Python, computer vision, and web technologies. I enjoy solving practical problems and continuously improving my technical skills.
+## What I’ve Worked On
 
-Currently, I am expanding my knowledge in cloud computing through the AWS Cloud Practitioner learning path and exploring DevOps tools and practices.
+*DevOps Engineer Intern, eBricks Inc. (April – December 2026)*
 
----
+- Maintained and troubleshot GitHub Actions build and release pipelines, including reusable workflows.
+- Provisioned GCP virtual machines, including GPU instances, and handled AWS tasks across IAM, EC2, EBS and Route 53.
+- Ran Docker and Docker Compose services and helped move process-based deployments into more secure containers.
+- Performed access reviews, configured Dependabot and integrated Semgrep and Gitleaks scans.
+- Worked with Helm configuration in a development Amazon EKS environment.
 
-##  Tech Stack
+## Tech Stack
 
-# Programming Languages  
-C++, Python, Go (Beginner)
+| Area | Tools |
+|---|---|
+| **Cloud** | AWS, Google Cloud, Azure (database provisioning support) |
+| **CI/CD** | GitHub Actions, reusable workflows, release automation |
+| **Containers** | Docker, Docker Compose; exposure to Amazon EKS and Helm |
+| **Security** | Semgrep, Gitleaks, Dependabot, IAM, least privilege |
+| **Languages & Scripting** | Python, Bash, C++, Go (beginner) |
+| **Systems & Version Control** | Linux, Git, GitHub |
 
-**Technologies & Concepts**  
-OpenCV (Basic), Flask (Basic), Machine Learning Fundamentals
+## Projects
 
-**Libraries & Tools**  
-Pandas, NumPy, Scikit-learn, Matplotlib, Git, GitHub, SQLite, Google Colab
+### ParkEase – Smart Parking Management System
+Final year project that detects parking space occupancy from real-time video, with a web interface for checking availability and reserving spaces.
+`Python` `Flask` `OpenCV` `SQLite` `HTML` `CSS` `JavaScript`
 
----
+### Student Academic Performance Prediction
+Classification models (Logistic Regression and Decision Trees) that predict student performance, evaluated with accuracy and confusion matrices.
+`Python` `Pandas` `Scikit-learn` `Matplotlib`
 
-# Projects
+## Currently Learning
 
-###  ParkEase – Smart Parking Management System
-A smart parking system that detects parking space occupancy using OpenCV-based image processing and provides a web interface for real-time monitoring and booking.
+- **AI Engineering:** AI/ML fundamentals and practical AI applications
+- **Infrastructure as Code:** Terraform
+- **Orchestration:** Kubernetes, Amazon EKS and Helm
+- **Observability:** monitoring, logging and troubleshooting
+- **Security:** security operations and penetration testing fundamentals
 
-###  Student Academic Performance Prediction
-A machine learning project that predicts student performance using classification models like Logistic Regression and Decision Trees.
+## Connect With Me
 
----
-
-##  Currently Learning
-- AWS Cloud Practitioner Learning Path  
-- Cloud Computing Fundamentals  
-- DevOps Basics (Linux, Docker - upcoming)
-
----
-
-## 📫 Connect With Me
-- LinkedIn: [https://www.linkedin.com/in/shazil-ahmad-shiraz-dev/ ](https://www.linkedin.com/in/shazil-ahmad-shiraz-dev/)
+[LinkedIn](https://www.linkedin.com/in/shazil-ahmad-shiraz-dev/) · [Email](mailto:shazilahmadshiraz@gmail.com)
